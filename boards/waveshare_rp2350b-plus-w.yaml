@@ -1,0 +1,13 @@
+name: "Waveshare RP2350B-Plus-W"
+chip: "RP2350"
+cores: "2x ARM Cortex-M33 + 2x RV32 Hazard3"
+flash: "16 MB"
+ram: "520 KB"
+usb: "type-c"
+dimensions: "21x56"
+connectivity: ["WiFi", "BLE"]
+connectors: []
+smd: true
+notes: ""
+image: "https://ae-pic-a1.aliexpress-media.com/kf/Sf4786dd448c04f7ab78f920f23a7ee78L.jpg"
+url: "https://www.waveshare.com/rp2350-plus.htm"
