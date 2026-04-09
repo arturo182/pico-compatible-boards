@@ -8,6 +8,6 @@ dimensions: "21x75"
 connectivity: ["Ethernet"]
 connectors: ["RJ45"]
 smd: false
-notes: "Optional PoE support"
+notes: "Optional PoE support, EOL"
 image: "https://www.wiznet.hk/629-thickbox_default/surf-5.jpg"
-url: "https://docs.wiznet.io/Product/Open-Source-Hardware/surf5"
+url: "https://docs.wiznet.io/Product/Chip/Chip_Related_modules/surf5"

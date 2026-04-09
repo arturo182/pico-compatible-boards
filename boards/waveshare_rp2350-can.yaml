@@ -10,4 +10,4 @@ connectors: ["CAN"]
 smd: false
 notes: "Not full-size"
 image: "https://thepihut.com/cdn/shop/files/waveshare-rp2350-can-development-board-waveshare-wav-30945-1160322334.jpg"
-url: "https://www.waveshare.com/product/raspberry-pi/boards-kits/raspberry-pi-pico-3/rp2350-can.htm"
+url: "https://www.waveshare.com/rp2350-can.htm"

@@ -10,4 +10,4 @@ connectors: ["RJ45"]
 smd: false
 notes: ""
 image: "https://docs.wiznet.io/assets/images/w6100-evb-pico2-docs-0d662aa52a0089de8d06d14d756c1e12.png"
-url: "https://docs.wiznet.io/Product/iEthernet/W6100/w6100-evb-pico2"
+url: "https://docs.wiznet.io/Product/Chip/Ethernet/W6100/w6100-evb-pico2"

@@ -10,4 +10,4 @@ connectors: ["RJ45"]
 smd: false
 notes: "0.96\" LCD"
 image: "https://thepihut.com/cdn/shop/files/ethernet-mini-development-board-rp2350-waveshare-wav-29266-72695910891905.jpg"
-url: "https://www.waveshare.com/product/raspberry-pi/boards-kits/raspberry-pi-pico-3/rp2350-eth.htm"
+url: "https://www.waveshare.com/rp2350-eth.htm"

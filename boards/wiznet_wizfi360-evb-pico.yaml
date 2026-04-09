@@ -8,6 +8,6 @@ dimensions: "21x75"
 connectivity: ["WiFi"]
 connectors: []
 smd: true
-notes: ""
+notes: "EOL"
 image: "https://docs.wiznet.io/assets/images/WizFi360-EVB-Pico_Main-9b7c937889c2fa7b853d254b13df5ae1.png"
-url: "https://docs.wiznet.io/Product/Open-Source-Hardware/wizfi360-evb-pico"
+url: "https://docs.wiznet.io/Product/Chip/Chip_Related_modules/wizfi360-evb-pico"
